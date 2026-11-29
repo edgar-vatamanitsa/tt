@@ -9,7 +9,7 @@ A tiny plain-text task system that lives in the `tasks/` folder of your repo, pl
 ### Homebrew (macOS and Linux)
 
 ```console
-$ brew install edgar-vatamanitsa/tap-tt/tt
+$ brew install edgar-vatamanitsa/tap/tt
 ```
 
 Upgrade later with `brew upgrade tt`. Homebrew's main repository already has an unrelated `tt` (a Tarantool tool), so the tap name must be written in full, and the two can't be installed at the same time.
